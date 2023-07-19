@@ -19,5 +19,8 @@ Returns true if the entity is on ground, otherwise false
 if (_entity.IsGrounded)
     _entity.JumpEntity();
 ```
+What is [`JumpEntity()`](#fields)
 
-[test](#fields)
+## DamageForce `READ ONLY`
+
+### Definition
