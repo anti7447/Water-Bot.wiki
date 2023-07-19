@@ -19,3 +19,5 @@ Returns true if the entity is on ground, otherwise false
 if (_entity.IsGrounded)
     _entity.JumpEntity();
 ```
+
+[test](#fields)
